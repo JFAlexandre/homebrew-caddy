@@ -97,7 +97,7 @@ class CaddyMacMini < Formula
     github.com/hslatman/caddy-crowdsec-bouncer/http@v0.14.1
     github.com/hslatman/caddy-crowdsec-bouncer/layer4@v0.14.1
     github.com/hslatman/caddy-crowdsec-bouncer/crowdsec@v0.14.1
-    github.com/caddy-dns/ovh@v1.1.0
+    github.com/caddy-dns/ovh@v1.1.1
     github.com/caddy-dns/cloudflare@v0.2.4
     github.com/corazawaf/coraza-caddy/v2@v2.6.2
   ].freeze
